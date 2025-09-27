@@ -1,0 +1,146 @@
+[
+  {
+    "problem-title": "Login Issues - Can't Access Account",
+    "problem-type": "Open",
+    "problem-description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still...",
+    "problem-id": "#1001",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "John Smith",
+    "date": "1/15/2025"
+  },
+  {
+    "problem-title": "Payment Failed - Card Declined",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer attempted to pay using Visa ending 1234 but the payment keeps failing despite sufficient balance.",
+    "problem-id": "#1002",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Sarah Johnson",
+    "date": "1/16/2025"
+  },
+  {
+    "problem-title": "Unable to Download Invoice",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer cannot download their January invoice from the billing section. The download button is...",
+    "problem-id": "#1003",
+    "problem-priority": "MEDIUM PRIORITY",
+    "person-name": "Michael Brown",
+    "date": "1/17/2025"
+  },
+  {
+    "problem-title": "Incorrect Billing Address",
+    "problem-type": "Open",
+    "problem-description": "Customer’s billing address shows a different city. They updated it but it still displays the old one.",
+    "problem-id": "#1004",
+    "problem-priority": "LOW PRIORITY",
+    "person-name": "Emily Davis",
+    "date": "1/18/2025"
+  },
+  {
+    "problem-title": "Subscription Not Renewing Automatically",
+    "problem-type": "Open",
+    "problem-description": "Customer's annual subscription did not auto-renew despite having auto-renew enabled.",
+    "problem-id": "#1005",
+    "problem-priority": "MEDIUM PRIORITY",
+    "person-name": "Olivia Carter",
+    "date": "1/19/2025"
+  },
+  {
+    "problem-title": "App Crashes on Launch",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer reports that the mobile app crashes immediately after opening on Android 13.",
+    "problem-id": "#1006",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Liam Wilson",
+    "date": "1/20/2025"
+  },
+  {
+    "problem-title": "Refund Not Processed",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer requested a refund two weeks ago but hasn't received confirmation or payment.",
+    "problem-id": "#1007",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Ava Martinez",
+    "date": "1/21/2025"
+  },
+  {
+    "problem-title": "Two-Factor Authentication Not Working",
+    "problem-type": "Open",
+    "problem-description": "Customer is unable to receive the 2FA code via SMS or email, blocking account access.",
+    "problem-id": "#1008",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Noah Lee",
+    "date": "1/22/2025"
+  },
+  {
+    "problem-title": "Delayed Email Notifications",
+    "problem-type": "Open",
+    "problem-description": "Customer reports receiving email alerts several hours after the event occurs.",
+    "problem-id": "#1009",
+    "problem-priority": "LOW PRIORITY",
+    "person-name": "Emma Patel",
+    "date": "1/23/2025"
+  },
+  {
+    "problem-title": "Incorrect Tax Calculation",
+    "problem-type": "Open",
+    "problem-description": "Customer noticed that the tax amount on their invoice is higher than expected.",
+    "problem-id": "#1010",
+    "problem-priority": "MEDIUM PRIORITY",
+    "person-name": "James Kim",
+    "date": "1/24/2025"
+  },
+  {
+    "problem-title": "Unable to Change Profile Picture",
+    "problem-type": "Open",
+    "problem-description": "Customer uploads a new profile photo but it doesn't update on their dashboard.",
+    "problem-id": "#1011",
+    "problem-priority": "LOW PRIORITY",
+    "person-name": "Sophia Nguyen",
+    "date": "1/25/2025"
+  },
+  {
+    "problem-title": "Live Chat Not Connecting",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer tried to reach support via live chat but the widget keeps loading indefinitely.",
+    "problem-id": "#1012",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Benjamin Clark",
+    "date": "1/26/2025"
+  },
+  {
+    "problem-title": "Wrong Product Delivered",
+    "problem-type": "In - Progress",
+    "problem-description": "Customer ordered a laptop but received a tablet instead. Return initiated.",
+    "problem-id": "#1013",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Charlotte Adams",
+    "date": "1/27/2025"
+  },
+  {
+    "problem-title": "Account Locked After Failed Login Attempts",
+    "problem-type": "Open",
+    "problem-description": "Customer's account is locked due to multiple failed login attempts. Needs manual unlock.",
+    "problem-id": "#1014",
+    "problem-priority": "MEDIUM PRIORITY",
+    "person-name": "Henry Thompson",
+    "date": "1/28/2025"
+  },
+  {
+    "problem-title": "Missing Loyalty Points",
+    "problem-type": "Open",
+    "problem-description": "Customer made a qualifying purchase but loyalty points were not credited.",
+    "problem-id": "#1015",
+    "problem-priority": "LOW PRIORITY",
+    "person-name": "Amelia Wright",
+    "date": "1/29/2025"
+  },
+  {
+    "problem-title": "System Error During Checkout",
+    "problem-type": "Open",
+    "problem-description": "Customer encounters a server error when trying to complete checkout.",
+    "problem-id": "#1016",
+    "problem-priority": "HIGH PRIORITY",
+    "person-name": "Daniel Scott",
+    "date": "1/30/2025"
+  }
+]
